@@ -1,0 +1,20 @@
+# Typora files
+.typora/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Backup files
+*~
+*.swp
+*.swo
+
+# Build artifacts
+*.o
+*.exe
+*.out
